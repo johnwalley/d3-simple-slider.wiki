@@ -7,3 +7,5 @@ Resources:
 Examples:
 
 * [jQuery UI Slider](https://jqueryui.com/slider/)
+* [YUI[(https://yuilibrary.com/yui/docs/slider/slider-basic.html)
+* [noUiSlider](https://refreshless.com/nouislider/)
